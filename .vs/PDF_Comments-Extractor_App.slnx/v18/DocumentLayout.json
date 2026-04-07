@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\adhi.saptadi\\OneDrive - Neways Electronics International NV\\Documents\\GitHub\\PDF_Comments-Extractor_App\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D207006D-4C98-7E0C-BD18-EDCB186C8755}|PDF_Comments-Extractor_App.csproj|C:\\Users\\adhi.saptadi\\OneDrive - Neways Electronics International NV\\Documents\\GitHub\\PDF_Comments-Extractor_App\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D207006D-4C98-7E0C-BD18-EDCB186C8755}|PDF_Comments-Extractor_App.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D207006D-4C98-7E0C-BD18-EDCB186C8755}|PDF_Comments-Extractor_App.csproj|c:\\users\\adhi.saptadi\\onedrive - neways electronics international nv\\documents\\github\\pdf_comments-extractor_app\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D207006D-4C98-7E0C-BD18-EDCB186C8755}|PDF_Comments-Extractor_App.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D207006D-4C98-7E0C-BD18-EDCB186C8755}|PDF_Comments-Extractor_App.csproj|c:\\users\\adhi.saptadi\\onedrive - neways electronics international nv\\documents\\github\\pdf_comments-extractor_app\\pdf_comments-extractor_app.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D207006D-4C98-7E0C-BD18-EDCB186C8755}|PDF_Comments-Extractor_App.csproj|solutionrelative:pdf_comments-extractor_app.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D207006D-4C98-7E0C-BD18-EDCB186C8755}|PDF_Comments-Extractor_App.csproj|c:\\users\\adhi.saptadi\\onedrive - neways electronics international nv\\documents\\github\\pdf_comments-extractor_app\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D207006D-4C98-7E0C-BD18-EDCB186C8755}|PDF_Comments-Extractor_App.csproj|solutionrelative:form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\adhi.saptadi\\OneDrive - Neways Electronics International NV\\Documents\\GitHub\\PDF_Comments-Extractor_App\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\adhi.saptadi\\OneDrive - Neways Electronics International NV\\Documents\\GitHub\\PDF_Comments-Extractor_App\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAKYAAAAAAAAAAAASwMcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T12:03:02.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\adhi.saptadi\\OneDrive - Neways Electronics International NV\\Documents\\GitHub\\PDF_Comments-Extractor_App\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\adhi.saptadi\\OneDrive - Neways Electronics International NV\\Documents\\GitHub\\PDF_Comments-Extractor_App\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T13:50:35.669Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PDF_Comments-Extractor_App.csproj",
+              "DocumentMoniker": "C:\\Users\\adhi.saptadi\\OneDrive - Neways Electronics International NV\\Documents\\GitHub\\PDF_Comments-Extractor_App\\PDF_Comments-Extractor_App.csproj",
+              "RelativeDocumentMoniker": "PDF_Comments-Extractor_App.csproj",
+              "ToolTip": "C:\\Users\\adhi.saptadi\\OneDrive - Neways Electronics International NV\\Documents\\GitHub\\PDF_Comments-Extractor_App\\PDF_Comments-Extractor_App.csproj",
+              "RelativeToolTip": "PDF_Comments-Extractor_App.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-01T13:22:36.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\adhi.saptadi\\OneDrive - Neways Electronics International NV\\Documents\\GitHub\\PDF_Comments-Extractor_App\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\adhi.saptadi\\OneDrive - Neways Electronics International NV\\Documents\\GitHub\\PDF_Comments-Extractor_App\\Form1.Designer.cs",
+              "RelativeToolTip": "Form1.Designer.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T12:06:15.577Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
