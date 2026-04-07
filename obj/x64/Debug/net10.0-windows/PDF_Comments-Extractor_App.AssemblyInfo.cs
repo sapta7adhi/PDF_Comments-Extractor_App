@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PDF_Comments-Extractor_App")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3050bfa361987e3b763e233ef22b3cd3112d1af5")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f1bb9e185be542a19949e031ae37207cac100c19")]
 [assembly: System.Reflection.AssemblyProductAttribute("PDF_Comments-Extractor_App")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PDF_Comments-Extractor_App")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
