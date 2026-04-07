@@ -1,1 +1,0 @@
-# PDF_Comments-Extractor_App
